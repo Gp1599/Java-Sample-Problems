@@ -1,0 +1,6 @@
+photos
+.vscode
+lib
+*.class
+
+._*
